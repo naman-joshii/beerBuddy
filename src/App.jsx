@@ -60,9 +60,15 @@ function App() {
             </h1>
           </div>
           
-          <p className="text-lg text-gray-600 mb-8">
+          <p className="text-lg text-gray-600 mb-4">
             Tell us what you're craving in your language, and we'll recommend the perfect drink!
           </p>
+          
+          {/* Frontend-only mode indicator */}
+          <div className="inline-flex items-center px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm mb-6">
+            <div className="w-2 h-2 bg-blue-500 rounded-full mr-2"></div>
+            Frontend Demo Mode - Using Sample Data
+          </div>
 
           {/* Search Input with Google Input Tools */}
           <div className="relative max-w-2xl mx-auto">

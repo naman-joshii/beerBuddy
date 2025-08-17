@@ -42,7 +42,7 @@ const BeverageCard = ({ beverage }) => {
   }
 
   return (
-    <div className="beverage-card">
+    <div className="beverage-card mb-3">
       {/* Card Header */}
       <div className="flex justify-between items-start mb-4">
         <div className="flex-1">
@@ -115,21 +115,8 @@ const BeverageCard = ({ beverage }) => {
 
       {/* Expandable Details */}
       <div>
-        <button
-          onClick={() => setShowDetails(!showDetails)}
-          className="flex items-center justify-between w-full p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
-        >
-          <span className="font-medium text-gray-700">
-            {showDetails ? 'Hide Details' : 'Show Details'}
-          </span>
-          {showDetails ? (
-            <ChevronUp className="w-4 h-4 text-gray-600" />
-          ) : (
-            <ChevronDown className="w-4 h-4 text-gray-600" />
-          )}
-        </button>
-
-        {showDetails && (
+        
+      
           <div className="mt-4 space-y-3 pt-3 border-t border-gray-100">
             {/* Ingredients */}
             {beverage.ingredients && beverage.ingredients.length > 0 && (
@@ -166,18 +153,10 @@ const BeverageCard = ({ beverage }) => {
               </div>
             )}
           </div>
-        )}
+
       </div>
 
-      {/* Action Buttons */}
-      <div className="mt-6 flex space-x-3">
-        <button className="flex-1 bg-primary-500 hover:bg-primary-600 text-white py-2 px-4 rounded-lg font-medium transition-colors">
-          Order Now
-        </button>
-        <button className="px-4 py-2 border border-gray-300 hover:border-gray-400 text-gray-700 rounded-lg font-medium transition-colors">
-          Save Recipe
-        </button>
-      </div>
+     
     </div>
   )
 }
